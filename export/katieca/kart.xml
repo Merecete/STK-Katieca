@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kart name              = "Katieca"
+      version           = "3"
+      model-file        = "katieca.spm"
+      icon-file         = "katieca_icon.png"
+      minimap-icon-file = "katieca_map_icon.png"
+      shadow-file       = "katieca_shadow.png"
+      type              = "light"
+      groups            = "standard"
+      rgb               = "0.73 0.50 0.97" >
+  <sounds engine = "small">
+      <skid name="default"/>
+  </sounds>
+  <animations left = "0"
+              straight = "10"
+              right = "20"
+              backpedal-left = "24"
+              backpedal = "29"
+              backpedal-right = "34"
+              start-jump = "39"
+              start-jump-loop = "43"
+              end-jump = "47"
+              start-winning = "54"
+              start-winning-loop = "62"
+              end-winning = "82"
+              end-winning-straight = "90"
+              start-losing = "94"
+              start-losing-loop = "102"
+              end-losing = "122"
+              end-losing-straight = "130"
+              selection-start = "134"
+              selection-end = "189"/>
+  <wheels>
+    <front-left position = "-0.470000 0.150000 0.550000"
+                 model    = "wheel-front-left.spm"       />
+    <front-right position = "0.470000 0.150000 0.550000"
+                 model    = "wheel-front-right.spm"       />
+    <rear-left position = "-0.450000 0.170000 -0.550000"
+                 model    = "wheel-rear-left.spm"       />
+    <rear-right position = "0.450000 0.170000 -0.550000"
+                 model    = "wheel-rear-right.spm"       />
+  </wheels>
+  <nitro-emitter>
+    <nitro-emitter-a position = "-0.270000 0.200000 -0.990000" />
+    <nitro-emitter-b position = "0.270000 0.200000 -0.990000" />
+  </nitro-emitter>
+  <headlights>
+    <object position="-0.215000 0.370000 0.815000"
+            rotation="0.000000 -0.000000 0.000000"
+            scale="1.000000 1.000000 1.000000"
+            color="255 127 198"
+            radius="2.50"
+            energy="0.75"
+            inner-cone="0.582"
+            outer-cone="0.873"
+            type="spot"
+    />
+    <object position="0.215000 0.370000 0.815000"
+            rotation="0.000000 -0.000000 0.000000"
+            scale="1.000000 1.000000 1.000000"
+            color="255 127 198"
+            radius="2.50"
+            energy="0.75"
+            inner-cone="0.582"
+            outer-cone="0.873"
+            type="spot"
+    />
+  </headlights>
+  <hat position="0.000000 0.930000 -0.170000"
+       rotation="0.000007 -0.000000 -0.000000"
+       scale="1.000000 1.000000 1.000000"
+       bone="HEAD"/>
+</kart>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<materials>
+  <material name="katieca_lamp.png" shader="unlit"/>
+</materials>
