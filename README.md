@@ -5,10 +5,9 @@ Overview
 
 This repository contains the 3D model, textures, and build scripts for Katieca, a playable kart for SuperTuxKart. The kart is based on the KatieCAD mascot and can be imported directly into the game.
 
-![Screenshot1](previews/gesicht_f1.png)
-![Screenshot2](previews/vorne_schraeg_f150.png)
-![Screenshot3](previews/vorne_schraeg_f1.png)
-![Screenshot4](previews/hinten_schraeg_f11.png)
+![Screenshot1](previews/vorne_schraeg_f150.png)
+![Screenshot2](previews/vorne_schraeg_f1.png)
+![Screenshot3](previews/hinten_schraeg_f11.png)
 
 ## Installation
 
